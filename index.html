@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Who Wants To Be A Millionaire?</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game">
+  <section id="home">
+    <div class="logo">💰</div>
+    <p class="small-title">THE ULTIMATE VOCABULARY GAME</p>
+
+    <h1>WHO WANTS TO BE A<br>
+      <span>MILLIONAIRE?</span>
+    </h1>
+
+    <p class="description">
+      Test your English. Challenge yourself.<br>
+      Become a vocabulary millionaire!
+    </p>
+
+    <div class="level-title">SELECT YOUR LEVEL</div>
+
+    <button class="level-btn" onclick="startGame('elementary')">
+      <span>01</span>
+      ELEMENTARY
+      <span>➜</span>
+    </button>
+
+    <button class="level-btn" onclick="startGame('pre')">
+      <span>02</span>
+      PRE-INTERMEDIATE
+      <span>➜</span>
+    </button>
+
+    <p class="footer">30 QUESTIONS • 3 STAGES • 1 MILLION</p>
+  </section>
+
+  <section id="game" hidden>
+
+    <div class="game-header">
+      <button class="home-btn" onclick="goHome()">⌂ HOME</button>
+      <span id="level"></span>
+      <span id="number"></span>
+    </div>
+
+    <h2 id="money">$1,000</h2>
+
+    <div class="stage-line">
+      <span id="stage"></span>
+    </div>
+
+    <div class="lifelines">
+      <button id="fifty" onclick="useFifty()">50:50</button>
+      <button id="skip" onclick="useSkip()">SKIP</button>
+      <button id="hint" onclick="useHint()">HINT</button>
+    </div>
+
+    <div class="question-box">
+      <h2 id="question"></h2>
+      <div id="answers"></div>
+    </div>
+
+    <p id="feedback"></p>
+
+  </section>
+
+  <section id="result" hidden>
+    <div class="logo">🏆</div>
+    <h1 id="resultTitle"></h1>
+    <p id="resultText"></p>
+    <button class="level-btn" onclick="restartGame()">PLAY AGAIN ↻</button>
+    <button class="level-btn" onclick="goHome()">⌂ HOME</button>
+  </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
